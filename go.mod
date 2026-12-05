@@ -8,8 +8,9 @@ require (
 	github.com/alecthomas/chroma/v3 v3.1.0
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/spf13/cobra v1.10.2
-	github.com/yuin/goldmark v1.8.7
+	github.com/yuin/goldmark v1.7.4
 	github.com/yuin/goldmark-highlighting/v2 v2.0.0-20230729083705-37449abec8cc
+	github.com/yuin/goldmark/v2 v2.1.16
 	oss.terrastruct.com/d2 v0.7.2
 )
 
